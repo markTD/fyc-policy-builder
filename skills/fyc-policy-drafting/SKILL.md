@@ -116,6 +116,6 @@ Default output is one Markdown document the user can copy. It includes, in order
 
 Follow it with a short "Other additions" list for new statements that had no prior provision, each with its statement number and reason. Then give the full new draft, source table, open questions, assumptions, and footer as usual.
 
-If Grok Bot can also produce a .docx (or another downloadable file) with only built-in capabilities, offer that as an option after the Markdown draft. Use only built-in capabilities for this; do not add an outside tool or extra setup to make a Word file.
+If a .docx export is available (or another downloadable file) with only built-in capabilities, offer that as an option after the Markdown draft. Use only built-in capabilities for this; do not add an outside tool or extra setup to make a Word file.
 
 After the draft, hand it back for the named person to review and approve.
