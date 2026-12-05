@@ -19,5 +19,6 @@
     "employee-handbook",
     "it-security"
   ],
-  "skills": "./skills/"
+  "skills": "./skills/",
+  "logo": "assets/logo.png"
 }
