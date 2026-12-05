@@ -1,0 +1,23 @@
+{
+  "name": "fyc-policy-builder-general",
+  "displayName": "FYC Policy Builder (General)",
+  "version": "1.0.0",
+  "description": "Free skills for drafting written policies: HIPAA, IT security and acceptable use, privacy and records retention, employee handbooks, and common internal policies. It interviews you first, then writes a draft for review. Not legal advice.",
+  "author": {
+    "name": "Mark Donahue"
+  },
+  "publisher": "MTD071 LLC",
+  "homepage": "https://github.com/markTD/fyc-policy-builder",
+  "repository": "https://github.com/markTD/fyc-policy-builder",
+  "license": "MIT",
+  "keywords": [
+    "policy",
+    "hipaa",
+    "drafting",
+    "privacy",
+    "data-retention",
+    "employee-handbook",
+    "it-security"
+  ],
+  "skills": "./skills/"
+}

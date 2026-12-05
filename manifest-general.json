@@ -1,0 +1,67 @@
+[
+  {
+    "name": "fyc-getting-started",
+    "description": "Use this when starting any new policy job, or when the user's situation changes, to run the CRIT interview one question at a time and produce the interview record.",
+    "path": "skills/fyc-getting-started/SKILL.md"
+  },
+  {
+    "name": "fyc-policy-drafting",
+    "description": "Use this when the user says go after the interview record, to draft or redline one policy with the required header, section order, labels, source table, open questions, and footer.",
+    "path": "skills/fyc-policy-drafting/SKILL.md"
+  },
+  {
+    "name": "fyc-internal-policy",
+    "description": "Use this when the policy is a common internal policy with no close-fit specialized stack (expenses, remote work, conflicts, procurement), or as the base structure alongside another stack.",
+    "path": "skills/fyc-internal-policy/SKILL.md"
+  },
+  {
+    "name": "fyc-pack-builder",
+    "description": "Use this when the user needs a long-tail checklist no shipped stack covers (another state, a niche agency, an uncovered area), never to create, replace, or refresh a core stack.",
+    "path": "skills/fyc-pack-builder/SKILL.md"
+  },
+  {
+    "name": "fyc-setup-hipstack",
+    "description": "Use this when hipstack is chosen, to ask only the remaining HIPAA questions: care setting, covered entity or business associate, and any existing notice of privacy practices.",
+    "path": "skills/fyc-setup-hipstack/SKILL.md"
+  },
+  {
+    "name": "fyc-setup-hrstack",
+    "description": "Use this when hrstack is chosen, to ask only the remaining handbook questions: who is covered and whether an existing handbook or policy will be updated.",
+    "path": "skills/fyc-setup-hrstack/SKILL.md"
+  },
+  {
+    "name": "fyc-setup-secstack",
+    "description": "Use this when secstack is chosen, to ask only the remaining IT questions: devices, personal or BYOD use, SaaS tools, and any existing IT or acceptable-use policy.",
+    "path": "skills/fyc-setup-secstack/SKILL.md"
+  },
+  {
+    "name": "fyc-setup-privstack",
+    "description": "Use this when privstack is chosen, to ask only the remaining privacy and retention questions: external notice or internal policy, jurisdictions, and whether a retention schedule is in scope.",
+    "path": "skills/fyc-setup-privstack/SKILL.md"
+  },
+  {
+    "name": "fyc-hipstack-hipaa",
+    "description": "Use this when the organization handles protected health information or is drafting a HIPAA privacy or security policy.",
+    "path": "skills/fyc-hipstack-hipaa/SKILL.md"
+  },
+  {
+    "name": "fyc-hrstack-employee-handbook",
+    "description": "Use this when drafting or updating an employee handbook or a common workplace policy such as conduct, leave, or anti-harassment.",
+    "path": "skills/fyc-hrstack-employee-handbook/SKILL.md"
+  },
+  {
+    "name": "fyc-secstack-it-security-acceptable-use",
+    "description": "Use this when drafting an acceptable use, information security, or combined IT policy.",
+    "path": "skills/fyc-secstack-it-security-acceptable-use/SKILL.md"
+  },
+  {
+    "name": "fyc-privstack-privacy",
+    "description": "Use this when drafting a privacy policy or external privacy notice, alone or together with a data-retention policy.",
+    "path": "skills/fyc-privstack-privacy/SKILL.md"
+  },
+  {
+    "name": "fyc-privstack-data-retention",
+    "description": "Use this when drafting a records-retention or data-retention policy, on its own or with the privacy skill.",
+    "path": "skills/fyc-privstack-data-retention/SKILL.md"
+  }
+]
