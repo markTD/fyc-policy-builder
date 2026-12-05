@@ -41,7 +41,7 @@ Section 7 of the National Labor Relations Act protects most private-sector emplo
 
 ## State law items to confirm
 
-FYC Policy Builder v1 has no verified state citations. Name the state and the topic, label each item regulation (unverified; confirm), and do not add a state citation, amount, rate, or deadline. A later state extension can be drafted with fyc-pack-builder. List each item that applies as an open question, unless the user supplies the state rule:
+FYC Policy Builder has no verified state citations. Name the state and the topic, label each item regulation (unverified; confirm), and do not add a state citation, amount, rate, or deadline. A later state extension can be drafted with fyc-pack-builder. List each item that applies as an open question, unless the user supplies the state rule:
 
 - Paid leave: state paid sick leave, paid family leave, or other required leave
 - Final pay: when a departing employee's final paycheck is due, and how unused vacation is handled
